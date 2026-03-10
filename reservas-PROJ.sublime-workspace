@@ -1,0 +1,3326 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"val",
+				"$valor〔variable〕"
+			],
+			[
+				"comm-se",
+				"comm-section\tComment - Full section comment"
+			],
+			[
+				"ctr",
+				"ctrMostrarCategoria〔function〕"
+			],
+			[
+				"comm-sec",
+				"comm-section-header\tComment - Section header comment"
+			],
+			[
+				"comm-html",
+				"comm-html-footer\tComment - HTML section footer"
+			],
+			[
+				"comm",
+				"comm-section-header\tComment - Section header comment"
+			],
+			[
+				"comm-s",
+				"comm-subsection\tComment - Subsection comment"
+			],
+			[
+				"remo",
+				"remove〔function〕"
+			],
+			[
+				"print",
+				"print_r〔function〕"
+			],
+			[
+				"tabl",
+				"$tabla2〔variable〕"
+			],
+			[
+				"comm-",
+				"comm-html\tComment - HTML comment"
+			],
+			[
+				"min",
+				"min-height\tproperty"
+			],
+			[
+				"pad",
+				"padding-left\tproperty"
+			],
+			[
+				"bg",
+				"bg+\tbackground: ${1:#fff} url(${2}) ${3:0} ${4:0} ${5:no-repeat};"
+			],
+			[
+				"mar",
+				"margin\tproperty"
+			],
+			[
+				"bg-d",
+				"bg-dark \tBootstrap 4 Class"
+			],
+			[
+				"tran",
+				"transform\tproperty"
+			],
+			[
+				"font-",
+				"font-size\tproperty"
+			],
+			[
+				"wid",
+				"width\tproperty"
+			],
+			[
+				"texmd",
+				"text-md-left \tBootstrap 4 Class"
+			],
+			[
+				"box",
+				"box-shadow\tproperty"
+			],
+			[
+				"btn-l",
+				"btn-light \tBootstrap 4 Class"
+			],
+			[
+				"bgzc",
+				"bgsz-cv\tbackground-size: cover;"
+			],
+			[
+				"m",
+				"maxval"
+			],
+			[
+				"max",
+				"maxval〔variable〕"
+			],
+			[
+				"fill",
+				"fillStyle"
+			],
+			[
+				"dis",
+				"dispersionY〔variable〕"
+			],
+			[
+				"end",
+				"endY〔variable〕"
+			],
+			[
+				"en",
+				"endY"
+			],
+			[
+				"parse",
+				"parseInt〔function〕"
+			],
+			[
+				"start",
+				"startX〔variable〕"
+			],
+			[
+				"star",
+				"startX〔variable〕"
+			],
+			[
+				"cantidad",
+				"cantidady〔argument〕"
+			],
+			[
+				"conte",
+				"contexto〔variable〕"
+			],
+			[
+				"get",
+				"getElementById"
+			],
+			[
+				"data",
+				"dataTotal"
+			],
+			[
+				"btn-",
+				"btn-secondary \tBootstrap 4 Class"
+			],
+			[
+				"ta",
+				"ta-l\ttext-align: left;"
+			],
+			[
+				"vista_",
+				"vista_productosmasvendidos"
+			],
+			[
+				"d",
+				"display\tproperty"
+			],
+			[
+				"fle",
+				"flex-wrap\tproperty"
+			],
+			[
+				"spei",
+				"$speciality〔variable〕"
+			],
+			[
+				"array_pu",
+				"array_push〔function〕"
+			],
+			[
+				"espe",
+				"especialidades〔variable〕"
+			],
+			[
+				"border",
+				"border-radius\tproperty"
+			],
+			[
+				"marg",
+				"margin\tproperty"
+			],
+			[
+				"c",
+				"cptm\tCustom Post Type: Admin Messages"
+			],
+			[
+				"str_re",
+				"str_replace"
+			],
+			[
+				"time",
+				"timepicker"
+			],
+			[
+				"bgw",
+				"bg-white \tBootstrap 4 Class"
+			],
+			[
+				"special",
+				"$speciality〔variable〕"
+			],
+			[
+				"spe",
+				"$speciality〔variable〕"
+			],
+			[
+				"specialit",
+				"speciality"
+			],
+			[
+				"speciali",
+				"speciality_id"
+			],
+			[
+				"specia",
+				"speciality"
+			],
+			[
+				"alig",
+				"align-items\tproperty"
+			],
+			[
+				"pa",
+				"padding\tproperty"
+			],
+			[
+				"over",
+				"overflow-y\tproperty"
+			],
+			[
+				"caja",
+				"caja-contador-icono"
+			],
+			[
+				"caja-con",
+				"caja-contador-icono"
+			],
+			[
+				"caja-conta",
+				"caja-contador-icono"
+			],
+			[
+				"ff",
+				"ff-a\tfont-family: Arial, \"Helvetica Neue\", Helvetica, sans-serif;"
+			],
+			[
+				"align-items",
+				"align-items-end \tBootstrap 4 Class"
+			],
+			[
+				"texc",
+				"text-center \tBootstrap 4 Class"
+			],
+			[
+				"doctor",
+				"doctor_id"
+			],
+			[
+				"form",
+				"form-group"
+			],
+			[
+				"fomr",
+				"form-group"
+			],
+			[
+				"app",
+				"appointment/{{$a->id"
+			],
+			[
+				"card",
+				"card-body"
+			],
+			[
+				"lh",
+				"line-height\tproperty"
+			],
+			[
+				"for",
+				"form-group"
+			],
+			[
+				"colum",
+				"flex-column \tBootstrap 4 Class"
+			],
+			[
+				"bord",
+				"border-bottom\tproperty"
+			],
+			[
+				"btn-s",
+				"btn-success \tBootstrap 4 Class"
+			],
+			[
+				"dr",
+				"dropdown \tBootstrap 4 Class"
+			],
+			[
+				"cee",
+				"ceeluu.com"
+			],
+			[
+				"rgb",
+				"rgba()\tbackground-color"
+			],
+			[
+				"h1",
+				"h-100 \tBootstrap 4 Class"
+			],
+			[
+				"u",
+				"url()\tbackground-image"
+			],
+			[
+				"z",
+				"z-index\tproperty"
+			],
+			[
+				"fun",
+				"function〔keyword〕"
+			],
+			[
+				"h",
+				"height\tproperty"
+			],
+			[
+				"var",
+				"var_dump〔function〕"
+			],
+			[
+				"border-r",
+				"border-r-0 \tTailwind Class"
+			],
+			[
+				"trnas",
+				"transition\tproperty"
+			],
+			[
+				"trans",
+				"translateY()\ttransform"
+			],
+			[
+				"tra",
+				"transition\tproperty"
+			],
+			[
+				"button",
+				"button-dashboard"
+			],
+			[
+				"bg-",
+				"bg-danger \tBootstrap 4 Class"
+			],
+			[
+				"form-",
+				"form-group"
+			],
+			[
+				"pr",
+				"pr-0 \tBootstrap 4 Class"
+			],
+			[
+				"nav",
+				"navbar-responsive-open"
+			],
+			[
+				"co",
+				"collapse \tBootstrap 4 Class"
+			],
+			[
+				"cl",
+				"click〔function〕"
+			],
+			[
+				"bus",
+				"busqueda"
+			],
+			[
+				"b",
+				"$busqueda〔variable〕"
+			],
+			[
+				"Car",
+				"CartDetail〔class〕"
+			],
+			[
+				"text-w",
+				"text-white \tBootstrap 4 Class"
+			],
+			[
+				"PRod",
+				"ProductImage〔class〕"
+			],
+			[
+				"acf",
+				"$acfuser〔variable〕"
+			],
+			[
+				"text",
+				"text-center \tBootstrap 4 Class"
+			],
+			[
+				"ro",
+				"rotateX()\ttransform"
+			],
+			[
+				"certificad",
+				"certificados"
+			],
+			[
+				"flex",
+				"flex-column \tBootstrap 4 Class"
+			],
+			[
+				"proto",
+				"$protocolos〔variable〕"
+			],
+			[
+				"Pro",
+				"ProductImage"
+			],
+			[
+				"pro",
+				"products"
+			],
+			[
+				"ac",
+				"action\tAttr"
+			],
+			[
+				"image",
+				"imageUrl〔function〕"
+			],
+			[
+				"le",
+				"letter-spacing\tproperty"
+			],
+			[
+				"trasn",
+				"transform\tproperty"
+			],
+			[
+				"transl",
+				"translateX()\ttransform"
+			],
+			[
+				"boxs",
+				"box-shadow\tproperty"
+			],
+			[
+				"produ",
+				"$productos〔variable〕"
+			],
+			[
+				"Coller",
+				"Collective\\Html\\FormFacade〔class〕"
+			],
+			[
+				"Colle",
+				"Collective\\Html\\FormFacade〔class〕"
+			],
+			[
+				"_",
+				"_titulo_url"
+			],
+			[
+				"tex",
+				"text-center \tBootstrap 4 Class"
+			],
+			[
+				"bordra",
+				"border-radius\tproperty"
+			],
+			[
+				"img",
+				"img-fluid \tBootstrap 4 Class"
+			],
+			[
+				"wp_",
+				"wp_query"
+			],
+			[
+				"App",
+				"AppRoutingModule"
+			],
+			[
+				"bgz",
+				"bgsz-cv\tbackground-size: cover;"
+			],
+			[
+				"l",
+				"logo.jpg\tw:504 h:504"
+			],
+			[
+				"get_template_",
+				"get_template_directory"
+			],
+			[
+				"wp_en",
+				"wp_enqueue_style"
+			],
+			[
+				"fecha",
+				"fecha_actual"
+			],
+			[
+				"fecha_",
+				"$fecha_vigencia〔variable〕"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "modelos/conexion.php",
+			"settings":
+			{
+				"buffer_size": 198,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/banner-modelo.php",
+			"settings":
+			{
+				"buffer_size": 427,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/reservas-modelo.php",
+			"settings":
+			{
+				"buffer_size": 668,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/habitaciones-modelo.php",
+			"settings":
+			{
+				"buffer_size": 618,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/restaurante-modelo.php",
+			"settings":
+			{
+				"buffer_size": 447,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/recorrido-modelo.php",
+			"settings":
+			{
+				"buffer_size": 439,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/categoria-modelo.php",
+			"settings":
+			{
+				"buffer_size": 439,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "modelos/planes-modelo.php",
+			"settings":
+			{
+				"buffer_size": 427,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/info-habitaciones.php",
+			"settings":
+			{
+				"buffer_size": 8777,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/info-reservas.php",
+			"settings":
+			{
+				"buffer_size": 5612,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/header.php",
+			"settings":
+			{
+				"buffer_size": 7041,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/css/style.css",
+			"settings":
+			{
+				"buffer_size": 7614,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/js/reservas.js",
+			"settings":
+			{
+				"buffer_size": 1825,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/categoria-controlador.php",
+			"settings":
+			{
+				"buffer_size": 390,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/js/habitaciones.js",
+			"settings":
+			{
+				"buffer_size": 2632,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "ajax/habitaciones.ajax.php",
+			"settings":
+			{
+				"buffer_size": 470,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/planes.php",
+			"settings":
+			{
+				"buffer_size": 1440,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/modal.php",
+			"settings":
+			{
+				"buffer_size": 5276,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/js/menu.js",
+			"settings":
+			{
+				"buffer_size": 1132,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/planes-movil.php",
+			"settings":
+			{
+				"buffer_size": 1073,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/habitaciones.php",
+			"settings":
+			{
+				"buffer_size": 1199,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/C/Users/DELL/Desktop/php reservas/2. Datos dinámicos para la página de Inicio/02.PÁGINA INICIO/reservas-hotel/backend/backup_sql/categorias.sql",
+			"settings":
+			{
+				"buffer_size": 3695,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "controladores/banner-controlador.php",
+			"settings":
+			{
+				"buffer_size": 369,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/reservas-controlador.php",
+			"settings":
+			{
+				"buffer_size": 459,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/habitaciones-controlador.php",
+			"settings":
+			{
+				"buffer_size": 449,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/restaurante-controlador.php",
+			"settings":
+			{
+				"buffer_size": 404,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/recorrido-controlador.php",
+			"settings":
+			{
+				"buffer_size": 390,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/planes-controlador.php",
+			"settings":
+			{
+				"buffer_size": 362,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/banner.php",
+			"settings":
+			{
+				"buffer_size": 989,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/restaurante.php",
+			"settings":
+			{
+				"buffer_size": 1252,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "index.php",
+			"settings":
+			{
+				"buffer_size": 1203,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/modulos/recorrido-pueblo.php",
+			"settings":
+			{
+				"buffer_size": 1654,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/css/habitaciones.css",
+			"settings":
+			{
+				"buffer_size": 2674,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/habitaciones.php",
+			"settings":
+			{
+				"buffer_size": 262,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/plantilla.controlador.php",
+			"settings":
+			{
+				"buffer_size": 111,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "controladores/ruta.controlador.php",
+			"settings":
+			{
+				"buffer_size": 212,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/plantilla.php",
+			"settings":
+			{
+				"buffer_size": 4131,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/paginas/inicio.php",
+			"settings":
+			{
+				"buffer_size": 218,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "vistas/js/plantilla.js",
+			"settings":
+			{
+				"buffer_size": 7473,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+		[
+			[
+				[
+					"Packages/Python/Python.sublime-build",
+					""
+				],
+				[
+					"Packages/Python/Python.sublime-build",
+					"Syntax Check"
+				]
+			],
+			[
+				"Packages/Python/Python.sublime-build",
+				""
+			]
+		],
+		[
+			[
+				[
+					"Packages/Python/Python.sublime-build",
+					""
+				],
+				[
+					"Packages/Python/Python.sublime-build",
+					"Syntax Check"
+				],
+				[
+					"Packages/SublimeREPL/sublimerepl_build_system_hack.sublime-build",
+					""
+				]
+			],
+			[
+				"Packages/Python/Python.sublime-build",
+				""
+			]
+		]
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 203.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"reinte",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"rein",
+				"ReIndent: to 2"
+			],
+			[
+				"reint",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			],
+			[
+				"pa",
+				"Package Control: Install Package"
+			],
+			[
+				"reind",
+				"ReIndent: to 2"
+			],
+			[
+				"web",
+				"Build With: sublimerepl_build_system_hack"
+			],
+			[
+				"instal",
+				"Package Control: Install Package"
+			],
+			[
+				"reinde",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"reindent",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"reinden",
+				"ReIndent: to 2"
+			],
+			[
+				"pack",
+				"Package Control: Install Package"
+			],
+			[
+				"re",
+				"ReIndent: to 2"
+			],
+			[
+				"rei",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"reiden",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"reident",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"reide",
+				"ReIndent: to 2"
+			],
+			[
+				"reid",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"pac",
+				"Package Control: Install Package"
+			],
+			[
+				"package control ins",
+				"Package Control: Install Package"
+			],
+			[
+				"inden",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"ind",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"indn",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"ireinde",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"in",
+				"ReIndent: to 4"
+			],
+			[
+				"indent",
+				"Indexing Status"
+			],
+			[
+				"emmet to",
+				"Emmet: Toggle Comment"
+			],
+			[
+				"emmet",
+				"Emmet: Balance (inward)"
+			],
+			[
+				"emet",
+				"Emmet: Toggle Comment"
+			],
+			[
+				"inde",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"Package Control: int",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: list",
+				"Package Control: List Packages"
+			],
+			[
+				"Package Control: ins",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: in",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: li",
+				"Package Control: List Packages"
+			]
+		],
+		"width": 392.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/xampp/htdocs/php/reservas",
+		"/C/xampp/htdocs/php/reservas/ajax",
+		"/C/xampp/htdocs/php/reservas/controladores",
+		"/C/xampp/htdocs/php/reservas/modelos",
+		"/C/xampp/htdocs/php/reservas/vistas",
+		"/C/xampp/htdocs/php/reservas/vistas/js",
+		"/C/xampp/htdocs/php/reservas/vistas/paginas",
+		"/C/xampp/htdocs/php/reservas/vistas/paginas/modulos"
+	],
+	"file_history":
+	[
+		"/C/Users/DELL/Desktop/worange/iris.data",
+		"/C/Users/DELL/Desktop/worange/car.data",
+		"/C/Users/DELL/Desktop/worange/iris.arff",
+		"/C/Users/DELL/Desktop/worange/nuevo.csv",
+		"/C/Users/DELL/Desktop/worange/Worange/Clases/Archivo.cs",
+		"/C/Users/DELL/Desktop/worange/Worange/Clases/Global.cs",
+		"/C/Users/DELL/Desktop/mineria/otro material/segundo.csv",
+		"/C/Users/DELL/Desktop/mineria/otro material/a10.data",
+		"/C/Users/DELL/Desktop/mineria/otro material/a10.csv",
+		"/C/xampp/htdocs/tienda/functions.php",
+		"/C/xampp/htdocs/tienda/DB.php",
+		"/C/Users/DELL/Desktop/mineria/otro material/segundo.data",
+		"/C/Users/DELL/Documents/CUCEI/5to/Sem IS/PROYECTO/MicroCreditos/MicroCreditos/GestosDeVentana.cs",
+		"/C/Users/DELL/Desktop/mineria/otro material/la wea.csv",
+		"/C/xampp/htdocs/almacenes/Fernando Villanueva Carrillo/dashboard/app/controller/mes/enero.php",
+		"/C/xampp/htdocs/almacenes/Fernando Villanueva Carrillo/dashboard/app/db/consultas-mes.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/functions.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/footer.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/archive-certificado.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/scripts.js",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/archive-protocolo.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/style.css",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/single-certificado.php",
+		"/C/xampp/htdocs/laravel/hospital/public/css/style.css",
+		"/C/xampp/htdocs/ceeluu.com/wp-content/plugins/woocommerce/templates/loop/add-to-cart.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-3/content-product.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-3/header-home.php",
+		"/C/xampp/htdocs/almacenes/dashboard/app/db/consultas-mes.php",
+		"/C/Users/DELL/Desktop/ionic/5-peliculasApp/config.xml",
+		"/C/Users/DELL/Desktop/ionic/5-peliculasApp/resources/android/xml/network_security_config.xml",
+		"/C/Users/DELL/Downloads/northwind (1).sql",
+		"/C/xampp/htdocs/almacenes/consultas",
+		"/C/Users/DELL/Desktop/almacenes/semana 5/nw.sql",
+		"/C/Users/DELL/Desktop/almacenes/northwind 2.sql",
+		"/C/xampp/htdocs/curso php/mysql/mysql_connect.php",
+		"/C/Users/DELL/Desktop/almacenes/northwind_normalizado.sql",
+		"/C/xampp/htdocs/almacenes/dashboard/app/controller/noviembre.php",
+		"/C/xampp/htdocs/almacenes/dashboard/app/controller/diciembre.php",
+		"/C/xampp/htdocs/almacenes/dashboard/db.php",
+		"/C/xampp/htdocs/almacenes/imagen_random.php",
+		"/C/xampp/htdocs/almacenes/imagen.html",
+		"/C/xampp/htdocs/curso php/blog/buscar.php",
+		"/C/xampp/htdocs/curso php/blog/funciones.php",
+		"/C/xampp/htdocs/almacenes/dashboard/css/style.css",
+		"/C/xampp/htdocs/almacenes/dashboard/api.php",
+		"/C/xampp/htdocs/almacenes/dashboard/js/scripts.js",
+		"/C/xampp/htdocs/almacenes/ajax/ajax/01ejemTXT/ejemplo01.html",
+		"/C/Users/DELL/Documents/Desarrollo/materialkitpro-121/materialkitpro-121/assets/css/material-kit.css",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/css/material-kit.css",
+		"/C/xampp/apache/conf/httpd.conf",
+		"/C/Users/DELL/Desktop/almacenes/semana 5/apache/conf/httpd.conf",
+		"/C/xampp/phpMyAdmin/libraries/dbi/DBIMysqli.php",
+		"/C/Users/DELL/Desktop/almacenes/semana 5/mysql/README.router",
+		"/C/xampp/htdocs/curso php/mysql/pdo.php",
+		"/C/Users/DELL/Desktop/almacenes/northwind-profe.sql",
+		"/C/xampp/htdocs/laravel/hospital/resources/views/web/especialidad.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/resources/views/admin/Products/create.blade.php",
+		"/C/Users/DELL/Documents/CUCEI/5to/Progra/phonegap/invernadero/www/index.html",
+		"/C/Users/DELL/Documents/CUCEI/5to/Progra/phonegap/invernadero/www/js/funciones.js",
+		"/C/xampp/htdocs/laravel/hospital/resources/views/includes/dataTables.blade.php",
+		"/C/xampp/htdocs/laravel/hospital/public/js/app.js",
+		"/C/xampp/htdocs/laravel/hospital/resources/views/includes/list-appointments.blade.php",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/js/bootstrap-md.min.js",
+		"/C/xampp/htdocs/laravel/app-shop/routes/web.php",
+		"/C/xampp/htdocs/laravel/app-shop/resources/views/admin/Products/index.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/app/Http/Controllers/ProductController.php",
+		"/C/xampp/htdocs/laravel/hospital/database/seeds/UsersTableSeeder.php",
+		"/C/xampp/htdocs/laravel/app-shop/database/factories/UserFactory.php",
+		"/C/xampp/htdocs/laravel/app-shop/database/factories/CategoryFactory.php",
+		"/C/xampp/htdocs/laravel/app-shop/database/seeds/DatabaseSeeder.php",
+		"/C/xampp/htdocs/laravel/hospital/database/seeds/d.php",
+		"/C/xampp/htdocs/laravel/app-shop/database/migrations/2014_10_12_100000_create_password_resets_table.php",
+		"/C/xampp/htdocs/laravel/app-shop/database/migrations/2019_10_03_183758_create_products_table.php",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-pro-html-v2.1.1/material-kit-pro-html-v2.1.1/package.json",
+		"/C/laravel/Api/.env",
+		"/C/laravel/Api/la wea",
+		"/C/laravel/Api/Homestead.yaml",
+		"/C/Users/DELL/Desktop/hosts",
+		"/C/laravel/Api/vendor/bin/homestead",
+		"/C/xampp/htdocs/laravel/hospital/vendor/swiftmailer/swiftmailer/doc/headers.rst",
+		"/C/xampp/htdocs/laravel/hospital/resources/views/Bill/indexDoctors.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/resources/views/layouts/app.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/resources/views/welcome.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/resources/views/auth/login.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/resources/views/admin/Products/Images/index.blade.php",
+		"/C/xampp/htdocs/laravel/hospital/resources/views/hospital/office/showOffice.blade.php",
+		"/C/xampp/htdocs/laravel/hospital/resources/views/option/indexOptions.blade.php",
+		"/C/xampp/htdocs/laravel/app-shop/database/seeds/UsersTableSeeder.php",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/fontawesome/js/fontawesome.js",
+		"/C/Users/DELL/Desktop/a10.csv",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-pro-html-v2.1.1/material-kit-pro-html-v2.1.1/assets/demo/demo.js",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-pro-html-v2.1.1/material-kit-pro-html-v2.1.1/index.html",
+		"/C/xampp/htdocs/ceeluu.com/wp-login.php",
+		"/C/xampp/htdocs/ceeluu.com/.htaccess",
+		"/C/xampp/htdocs/ceeluu.com/wp-content/plugins/all-in-one-wp-security-and-firewall/admin/wp-security-user-login-menu.php",
+		"/C/Users/DELL/Downloads/aysel/default-form-(imported)-2019-09-24_17_55_36.csv",
+		"/C/Users/DELL/Desktop/upgrade/u515838835_ccep.sql",
+		"/C/xampp/htdocs/ceeluu.com/wp-config.php",
+		"/C/xampp/htdocs/ceeluu.com/wp-includes/functions.php",
+		"/C/xampp/htdocs/ceeluu.com/wp-settings.php",
+		"/C/xampp/mysql/data/ibdata1",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-pro-html-v2.1.1/material-kit-pro-html-v2.1.1/assets/css/material-kit.css",
+		"/C/Users/DELL/Documents/Desarrollo/materialkitpro-121/materialkitpro-121/index.html",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-master/index basic.html",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/css/material-kit.min.css",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-master/examples/login-page.html",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/js/i.html",
+		"/C/Users/DELL/Documents/Desarrollo/material-kit-master/assets/css/material-kit.css",
+		"/C/Users/DELL/Documents/Desarrollo/bootstrap 4.0/bootstrap.min.css",
+		"/C/xampp/htdocs/laravel/hospital/bootstrap/app.php",
+		"/C/Users/DELL/Documents/Desarrollo/materialkitpro-121/materialkitpro-121/template.html",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/js/material-kit.js",
+		"/C/xampp/htdocs/laravel/hospital/vendor/phpunit/php-text-template/src/Template.php",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/landing-page.css",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/default.css",
+		"/C/Users/DELL/Documents/Desarrollo/materialkitpro-121/materialkitpro-121/material-kit-pro-html-v1.2.1/index.html",
+		"/C/Users/DELL/Documents/Desarrollo/materialkitpro-121/materialkitpro-121/material-kit-pro-html-v1.2.1/assets/css/bootstrap.min.css",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/css/bootstrap.css",
+		"/C/Users/DELL/Documents/Desarrollo/materialkitpro-121/materialkitpro-121/material-kit-pro-html-v1.2.1/assets/css/material-kit.css",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/bootstrap/css/bootstrap.min.css",
+		"/C/xampp/htdocs/laravel/hospital/public/splash/vendor/material kit/ISSUE_TEMPLATE.md",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/storefront-functions.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/functions 2.php",
+		"/C/Users/DELL/Desktop/tabla faltantes.csv",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/template-homepage.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/template-medicos.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/single-product 2.php",
+		"/C/Users/DELL/AppData/Local/Temp/fz3temp-2/template-fullwidth.php"
+	],
+	"find":
+	{
+		"height": 39.0
+	},
+	"find_in_files":
+	{
+		"height": 133.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"la",
+			"id",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"input",
+			"ver disponi",
+			"jdsl",
+			"ce \"",
+			"orden",
+			"tabla1",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"reservas-hotel-copia",
+			"categorias",
+			"banner",
+			"Banner",
+			"banner",
+			"Banner",
+			"banner"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": true,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": false
+	},
+	"groups":
+	[
+		{
+			"selected": 9,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "modelos/conexion.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 198,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								198,
+								198
+							]
+						],
+						"settings":
+						{
+							"SL.75.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 38,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "modelos/banner-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 427,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								308,
+								308
+							]
+						],
+						"settings":
+						{
+							"SL.14.region_keys":
+							[
+							],
+							"SL.76.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 8,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "modelos/reservas-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 668,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								496,
+								496
+							]
+						],
+						"settings":
+						{
+							"SL.52.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 138.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 3,
+					"file": "modelos/habitaciones-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 618,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								276,
+								276
+							]
+						],
+						"settings":
+						{
+							"SL.15.region_keys":
+							[
+							],
+							"SL.42.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 54.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"type": "text"
+				},
+				{
+					"buffer": 4,
+					"file": "modelos/restaurante-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 447,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								63,
+								63
+							],
+							[
+								141,
+								141
+							],
+							[
+								246,
+								246
+							],
+							[
+								431,
+								431
+							]
+						],
+						"settings":
+						{
+							"SL.135.region_keys":
+							[
+							],
+							"SL.16.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 5,
+					"type": "text"
+				},
+				{
+					"buffer": 5,
+					"file": "modelos/recorrido-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 439,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								61,
+								61
+							],
+							[
+								137,
+								137
+							],
+							[
+								240,
+								240
+							],
+							[
+								423,
+								423
+							]
+						],
+						"settings":
+						{
+							"SL.129.region_keys":
+							[
+							],
+							"SL.17.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 4,
+					"type": "text"
+				},
+				{
+					"buffer": 6,
+					"file": "modelos/categoria-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 439,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								380,
+								380
+							]
+						],
+						"settings":
+						{
+							"SL.119.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 32,
+					"type": "text"
+				},
+				{
+					"buffer": 7,
+					"file": "modelos/planes-modelo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 427,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								296,
+								296
+							]
+						],
+						"settings":
+						{
+							"SL.104.region_keys":
+							[
+							],
+							"SL.18.region_keys":
+							[
+							],
+							"SL.19.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 3,
+					"type": "text"
+				},
+				{
+					"buffer": 8,
+					"file": "vistas/paginas/modulos/info-habitaciones.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 8777,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								5094,
+								4909
+							]
+						],
+						"settings":
+						{
+							"SL.107.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"SL.19.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"SL.77.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 612.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 11,
+					"type": "text"
+				},
+				{
+					"buffer": 9,
+					"file": "vistas/paginas/modulos/info-reservas.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 5612,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1727,
+								1727
+							]
+						],
+						"settings":
+						{
+							"SL.104.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"SL.21.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"SL.22.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 1256.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				},
+				{
+					"buffer": 10,
+					"file": "vistas/paginas/modulos/header.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 7041,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1320,
+								1320
+							]
+						],
+						"settings":
+						{
+							"SL.105.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 864.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 13,
+					"type": "text"
+				},
+				{
+					"buffer": 11,
+					"file": "vistas/css/style.css",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 7614,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								716,
+								716
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/CSS/CSS.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 684.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 12,
+					"type": "text"
+				},
+				{
+					"buffer": 12,
+					"file": "vistas/js/reservas.js",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1825,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								425,
+								425
+							]
+						],
+						"settings":
+						{
+							"SL.110.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"syntax": "Packages/JavaScript/JavaScript.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 10,
+					"type": "text"
+				},
+				{
+					"buffer": 13,
+					"file": "controladores/categoria-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 390,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"SL.51.region_keys":
+							[
+							],
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 20,
+					"type": "text"
+				},
+				{
+					"buffer": 14,
+					"file": "vistas/js/habitaciones.js",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2632,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								2187,
+								2187
+							]
+						],
+						"settings":
+						{
+							"SL.44.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/JavaScript/JavaScript.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 1819.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 15,
+					"type": "text"
+				},
+				{
+					"buffer": 15,
+					"file": "ajax/habitaciones.ajax.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 470,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								332,
+								332
+							]
+						],
+						"settings":
+						{
+							"SL.48.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 21,
+					"type": "text"
+				},
+				{
+					"buffer": 16,
+					"file": "vistas/paginas/modulos/planes.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1440,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1293,
+								1375
+							]
+						],
+						"settings":
+						{
+							"SL.108.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 54.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 30,
+					"type": "text"
+				},
+				{
+					"buffer": 17,
+					"file": "vistas/paginas/modulos/modal.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 5276,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								608,
+								608
+							]
+						],
+						"settings":
+						{
+							"SL.111.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 35,
+					"type": "text"
+				},
+				{
+					"buffer": 18,
+					"file": "vistas/js/menu.js",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1132,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								924,
+								924
+							]
+						],
+						"settings":
+						{
+							"auto_complete": false,
+							"syntax": "Packages/JavaScript/JavaScript.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 674.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 34,
+					"type": "text"
+				},
+				{
+					"buffer": 19,
+					"file": "vistas/paginas/modulos/planes-movil.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1073,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								656,
+								656
+							]
+						],
+						"settings":
+						{
+							"SL.115.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 270.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 29,
+					"type": "text"
+				},
+				{
+					"buffer": 20,
+					"file": "vistas/paginas/modulos/habitaciones.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1199,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1173,
+								1173
+							]
+						],
+						"settings":
+						{
+							"SL.127.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"SL.24.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 162.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 17,
+					"type": "text"
+				},
+				{
+					"buffer": 21,
+					"file": "/C/Users/DELL/Desktop/php reservas/2. Datos dinámicos para la página de Inicio/02.PÁGINA INICIO/reservas-hotel/backend/backup_sql/categorias.sql",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 3695,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								3188,
+								1206
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/SQL/SQL.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 594.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 33,
+					"type": "text"
+				},
+				{
+					"buffer": 22,
+					"file": "controladores/banner-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 369,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								216,
+								216
+							]
+						],
+						"settings":
+						{
+							"SL.26.region_keys":
+							[
+							],
+							"SL.34.region_keys":
+							[
+							],
+							"SL.81.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 55.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 9,
+					"type": "text"
+				},
+				{
+					"buffer": 23,
+					"file": "controladores/reservas-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 459,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								297,
+								297
+							]
+						],
+						"settings":
+						{
+							"SL.51.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 6,
+					"type": "text"
+				},
+				{
+					"buffer": 24,
+					"file": "controladores/habitaciones-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 449,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								326,
+								348
+							]
+						],
+						"settings":
+						{
+							"SL.41.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 22,
+					"type": "text"
+				},
+				{
+					"buffer": 25,
+					"file": "controladores/restaurante-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 404,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								243,
+								243
+							]
+						],
+						"settings":
+						{
+							"SL.134.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 27,
+					"type": "text"
+				},
+				{
+					"buffer": 26,
+					"file": "controladores/recorrido-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 390,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								237,
+								237
+							]
+						],
+						"settings":
+						{
+							"SL.130.region_keys":
+							[
+							],
+							"SL.43.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 24,
+					"type": "text"
+				},
+				{
+					"buffer": 27,
+					"file": "controladores/planes-controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 362,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								231,
+								231
+							]
+						],
+						"settings":
+						{
+							"SL.105.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"open_with_edit": true,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 36,
+					"type": "text"
+				},
+				{
+					"buffer": 28,
+					"file": "vistas/paginas/modulos/banner.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 989,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								63,
+								0
+							]
+						],
+						"settings":
+						{
+							"SL.82.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 26,
+					"type": "text"
+				},
+				{
+					"buffer": 29,
+					"file": "vistas/paginas/modulos/restaurante.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1252,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								743,
+								743
+							]
+						],
+						"settings":
+						{
+							"SL.139.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 378.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 25,
+					"type": "text"
+				},
+				{
+					"buffer": 30,
+					"file": "index.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1203,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								676,
+								676
+							]
+						],
+						"settings":
+						{
+							"SL.33.region_keys":
+							[
+							],
+							"SL.41.region_keys":
+							[
+							],
+							"SL.47.region_keys":
+							[
+							],
+							"SL.83.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 360.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 7,
+					"type": "text"
+				},
+				{
+					"buffer": 31,
+					"file": "vistas/paginas/modulos/recorrido-pueblo.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1654,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1191,
+								1191
+							]
+						],
+						"settings":
+						{
+							"SL.132.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 324.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 28,
+					"type": "text"
+				},
+				{
+					"buffer": 32,
+					"file": "vistas/css/habitaciones.css",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2674,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								320,
+								320
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/CSS/CSS.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 31,
+					"type": "text"
+				},
+				{
+					"buffer": 33,
+					"file": "vistas/paginas/habitaciones.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 262,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								262,
+								262
+							]
+						],
+						"settings":
+						{
+							"SL.122.region_keys":
+							[
+							],
+							"SL.36.region_keys":
+							[
+							],
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 19,
+					"type": "text"
+				},
+				{
+					"buffer": 34,
+					"file": "controladores/plantilla.controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 111,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								111,
+								111
+							]
+						],
+						"settings":
+						{
+							"SL.51.region_keys":
+							[
+							],
+							"SL.85.region_keys":
+							[
+							],
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 23,
+					"type": "text"
+				},
+				{
+					"buffer": 35,
+					"file": "controladores/ruta.controlador.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 212,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								209,
+								209
+							]
+						],
+						"settings":
+						{
+							"SL.89.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 37,
+					"type": "text"
+				},
+				{
+					"buffer": 36,
+					"file": "vistas/plantilla.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 4131,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								3517,
+								3517
+							]
+						],
+						"settings":
+						{
+							"SL.100.region_keys":
+							[
+							],
+							"SL.103.region_keys":
+							[
+							],
+							"SL.39.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"SL.43.region_keys":
+							[
+							],
+							"SL.53.region_keys":
+							[
+								"sublime_linter.protected_regions"
+							],
+							"auto_complete": false,
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 2089.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 16,
+					"type": "text"
+				},
+				{
+					"buffer": 37,
+					"file": "vistas/paginas/inicio.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 218,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								93,
+								93
+							]
+						],
+						"settings":
+						{
+							"SL.53.region_keys":
+							[
+							],
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 18,
+					"type": "text"
+				},
+				{
+					"buffer": 38,
+					"file": "vistas/js/plantilla.js",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 7473,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								417,
+								417
+							]
+						],
+						"settings":
+						{
+							"SL.49.region_keys":
+							[
+							],
+							"auto_complete": false,
+							"syntax": "Packages/JavaScript/JavaScript.sublime-syntax",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 14,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 27.0
+	},
+	"input":
+	{
+		"height": 54.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.GitSavvy":
+	{
+		"height": 126.0
+	},
+	"output.SublimeLinter":
+	{
+		"height": 0.0
+	},
+	"output.exec":
+	{
+		"height": 95.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "reservas-PROJ.sublime-project",
+	"replace":
+	{
+		"height": 50.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"info-resr",
+				"vistas\\paginas\\modulos\\info-reservas.php"
+			],
+			[
+				"",
+				"modelos\\reservas-modelo.php"
+			],
+			[
+				"reservas-con",
+				"controladores\\reservas-controlador.php"
+			],
+			[
+				"reservas-cotr",
+				"controladores\\reservas-controlador.php"
+			],
+			[
+				"index",
+				"index.php"
+			],
+			[
+				"info-reser",
+				"vistas\\paginas\\modulos\\info-reservas.php"
+			],
+			[
+				"reservas.js",
+				"vistas\\js\\reservas.js"
+			],
+			[
+				"info",
+				"vistas\\paginas\\modulos\\info-habitaciones.php"
+			],
+			[
+				"reser",
+				"vistas\\js\\reservas.js"
+			],
+			[
+				"style",
+				"vistas\\css\\style.css"
+			],
+			[
+				"header",
+				"vistas\\paginas\\modulos\\header.php"
+			],
+			[
+				"planti",
+				"vistas\\js\\plantilla.js"
+			],
+			[
+				"header.php",
+				"vistas\\paginas\\modulos\\header.php"
+			],
+			[
+				"info-res",
+				"vistas\\paginas\\modulos\\info-reservas.php"
+			],
+			[
+				"info-",
+				"vistas\\paginas\\modulos\\info-habitaciones.php"
+			],
+			[
+				"habitacion",
+				"vistas\\js\\habitaciones.js"
+			],
+			[
+				"plantilla",
+				"vistas\\plantilla.php"
+			],
+			[
+				"modulos/habi",
+				"vistas\\paginas\\modulos\\habitaciones.php"
+			],
+			[
+				"inicio",
+				"vistas\\paginas\\inicio.php"
+			],
+			[
+				"habitaciones.php",
+				"vistas\\paginas\\habitaciones.php"
+			],
+			[
+				"categori",
+				"controladores\\categoria-controlador.php"
+			],
+			[
+				"habit",
+				"vistas\\js\\habitaciones.js"
+			],
+			[
+				"habita",
+				"vistas\\js\\habitaciones.js"
+			],
+			[
+				"habitaciones",
+				"vistas\\js\\habitaciones.js"
+			],
+			[
+				"plantill",
+				"vistas\\plantilla.php"
+			],
+			[
+				"modal",
+				"vistas\\paginas\\modulos\\modal.php"
+			],
+			[
+				"plnaes",
+				"vistas\\paginas\\modulos\\planes.php"
+			],
+			[
+				"planes.php",
+				"vistas\\paginas\\modulos\\planes.php"
+			],
+			[
+				"controladorPlantilla",
+				"controladores\\plantilla.controlador.php"
+			],
+			[
+				"banner.php",
+				"vistas\\paginas\\modulos\\banner.php"
+			],
+			[
+				"a10.da",
+				"C:\\Users\\DELL\\Desktop\\mineria\\otro material\\a10.data"
+			],
+			[
+				"a10",
+				"C:\\Users\\DELL\\Desktop\\mineria\\otro material\\a10.data"
+			],
+			[
+				"db.",
+				"vendor\\laravel\\framework\\src\\Illuminate\\Support\\Facades\\DB.php"
+			],
+			[
+				"template",
+				"C:\\Users\\DELL\\AppData\\Local\\Temp\\fz3temp-3\\template-medico.php"
+			],
+			[
+				"sty",
+				"C:\\Users\\DELL\\AppData\\Local\\Temp\\fz3temp-3\\style.css"
+			],
+			[
+				"ar",
+				"C:\\Users\\DELL\\AppData\\Local\\Temp\\fz3temp-3\\archive-certificado.php"
+			],
+			[
+				"fun",
+				"C:\\Users\\DELL\\AppData\\Local\\Temp\\fz3temp-3\\functions.php"
+			],
+			[
+				"con",
+				"C:\\xampp\\htdocs\\almacenes\\consulta.php"
+			],
+			[
+				"n",
+				"C:\\Users\\DELL\\Downloads\\northwind (1).sql"
+			],
+			[
+				"consulta",
+				"C:\\xampp\\htdocs\\almacenes\\consulta.php"
+			],
+			[
+				"consu",
+				"C:\\xampp\\htdocs\\almacenes\\consulta.php"
+			],
+			[
+				"consul",
+				"C:\\xampp\\htdocs\\almacenes\\consulta.php"
+			],
+			[
+				"consulta.php",
+				"C:\\xampp\\htdocs\\almacenes\\consulta.php"
+			],
+			[
+				"consultas",
+				"C:\\xampp\\htdocs\\almacenes\\consultas"
+			],
+			[
+				"in",
+				"C:\\xampp\\htdocs\\almacenes\\imagen.html"
+			],
+			[
+				"db.php",
+				"C:\\xampp\\htdocs\\almacenes\\dashboard\\db.php"
+			],
+			[
+				"index.view",
+				"C:\\xampp\\htdocs\\almacenes\\dashboard\\index.view.php"
+			],
+			[
+				"editD",
+				"resources\\views\\hospital\\doctor\\editDoctor.blade.php"
+			],
+			[
+				"doctorContr",
+				"app\\Http\\Controllers\\DoctorController.php"
+			],
+			[
+				"editDo",
+				"resources\\views\\hospital\\doctor\\editDoctor.blade.php"
+			],
+			[
+				"DOCTORcONTRO",
+				"app\\Http\\Controllers\\DoctorController.php"
+			],
+			[
+				"webCon",
+				"app\\Http\\Controllers\\WebController.php"
+			],
+			[
+				"especialidad",
+				"resources\\views\\web\\especialidad.blade.php"
+			],
+			[
+				"doctores.",
+				"resources\\views\\web\\doctores.blade.php"
+			],
+			[
+				"web.bla",
+				"resources\\views\\layouts\\web.blade.php"
+			],
+			[
+				"especial",
+				"resources\\views\\web\\especialidades.blade.php"
+			],
+			[
+				"especialidades",
+				"resources\\views\\web\\especialidades.blade.php"
+			],
+			[
+				"webC",
+				"app\\Http\\Controllers\\WebController.php"
+			],
+			[
+				"doctor-card",
+				"resources\\views\\web\\includes\\doctor-card.blade.php"
+			],
+			[
+				"index.html",
+				"C:\\Users\\DELL\\Documents\\CUCEI\\5to\\Progra\\phonegap\\invernadero\\www\\index.html"
+			],
+			[
+				"web",
+				"routes\\web.php"
+			],
+			[
+				"scripts",
+				"public\\js\\scripts.js"
+			],
+			[
+				"WEB",
+				"routes\\web.php"
+			],
+			[
+				"speciality.blade",
+				"resources\\views\\hospital\\Speciality\\showSpeciality.blade.php"
+			],
+			[
+				"welcome",
+				"resources\\views\\welcome.blade.php"
+			],
+			[
+				"showA",
+				"resources\\views\\hospital\\appointment\\showAppointment.blade.php"
+			],
+			[
+				"scrip",
+				"public\\js\\scripts.js"
+			],
+			[
+				"home.bl",
+				"resources\\views\\home.blade.php"
+			],
+			[
+				"homeC",
+				"app\\Http\\Controllers\\HomeController.php"
+			],
+			[
+				"homeControll",
+				"app\\Http\\Controllers\\HomeController.php"
+			],
+			[
+				"homeCon",
+				"app\\Http\\Controllers\\HomeController.php"
+			],
+			[
+				"showDp",
+				"resources\\views\\hospital\\doctor\\showDoctor.blade.php"
+			],
+			[
+				"sho",
+				"resources\\views\\hospital\\office\\showOffice.blade.php"
+			],
+			[
+				"doctorB",
+				"resources\\views\\web\\doctor.blade.php"
+			],
+			[
+				"showD",
+				"resources\\views\\hospital\\doctor\\showDoctor.blade.php"
+			],
+			[
+				"doctor.bla",
+				"resources\\views\\web\\doctor.blade.php"
+			],
+			[
+				"PatientF",
+				"database\\factories\\PatientFactory.php"
+			],
+			[
+				"DoctorF",
+				"database\\factories\\DoctorFactory.php"
+			],
+			[
+				"Appoint",
+				"database\\factories\\AppointmentFactory.php"
+			],
+			[
+				"doctor-c",
+				"resources\\views\\web\\includes\\doctor-card.blade.php"
+			],
+			[
+				"especiali",
+				"resources\\views\\web\\especialidad.blade.php"
+			],
+			[
+				"espe",
+				"resources\\views\\web\\especialidades.blade.php"
+			],
+			[
+				"D",
+				"app\\Doctor.php"
+			],
+			[
+				"indexS",
+				"resources\\views\\hospital\\Speciality\\indexSpeciality.blade.php"
+			],
+			[
+				"speciali",
+				"app\\Speciality.php"
+			],
+			[
+				"indexDo",
+				"resources\\views\\hospital\\doctor\\indexDoctors.blade.php"
+			],
+			[
+				"App",
+				"app\\Http\\Controllers\\AppointmentController.php"
+			],
+			[
+				"createA",
+				"resources\\views\\hospital\\appointment\\createAppointment.blade.php"
+			],
+			[
+				"indeXS",
+				"resources\\views\\hospital\\Speciality\\indexSpeciality.blade.php"
+			],
+			[
+				"Special",
+				"app\\Http\\Controllers\\SpecialityController.php"
+			],
+			[
+				"showS",
+				"resources\\views\\hospital\\Speciality\\showSpeciality.blade.php"
+			],
+			[
+				"AppointmentCon",
+				"app\\Http\\Controllers\\AppointmentController.php"
+			],
+			[
+				"AppointmenTable",
+				"database\\seeds\\AppointmentsTableSeeder.php"
+			],
+			[
+				"editA",
+				"resources\\views\\hospital\\appointment\\editAppointment.blade.php"
+			],
+			[
+				"AppointmentC",
+				"app\\Http\\Controllers\\AppointmentController.php"
+			],
+			[
+				"create",
+				"resources\\views\\hospital\\appointment\\createAppointment.blade.php"
+			],
+			[
+				"EdiA",
+				"resources\\views\\hospital\\appointment\\editAppointment.blade.php"
+			],
+			[
+				"crea",
+				"resources\\views\\hospital\\appointment\\createAppointment.blade.php"
+			],
+			[
+				"script",
+				"public\\js\\scripts.js"
+			],
+			[
+				"indexA",
+				"resources\\views\\hospital\\appointment\\indexAppointment.blade.php"
+			],
+			[
+				"ShowD",
+				"resources\\views\\hospital\\doctor\\showDoctor.blade.php"
+			],
+			[
+				"Appo",
+				"app\\Http\\Controllers\\AppointmentController.php"
+			],
+			[
+				"createa",
+				"resources\\views\\hospital\\appointment\\createAppointment.blade.php"
+			],
+			[
+				"doctorCon",
+				"app\\Http\\Controllers\\DoctorController.php"
+			],
+			[
+				"createD",
+				"resources\\views\\hospital\\doctor\\createDoctor.blade.php"
+			],
+			[
+				"editDoc",
+				"resources\\views\\hospital\\doctor\\editDoctor.blade.php"
+			],
+			[
+				"edit",
+				"resources\\views\\hospital\\doctor\\editDoctor.blade.php"
+			],
+			[
+				"edi",
+				"resources\\views\\hospital\\doctor\\editDoctor.blade.php"
+			],
+			[
+				"scri",
+				"public\\js\\scripts.js"
+			],
+			[
+				"CreateD",
+				"resources\\views\\hospital\\doctor\\createDoctor.blade.php"
+			],
+			[
+				"scr",
+				"public\\js\\scripts.js"
+			],
+			[
+				"Doctor.php",
+				"app\\Doctor.php"
+			],
+			[
+				"CreateA",
+				"resources\\views\\hospital\\appointment\\createAppointment.blade.php"
+			],
+			[
+				"welco",
+				"resources\\views\\welcome.blade.php"
+			],
+			[
+				"styl",
+				"public\\css\\style.css"
+			],
+			[
+				"Office",
+				"app\\Office.php"
+			],
+			[
+				"officeC",
+				"app\\Http\\Controllers\\OfficeController.php"
+			],
+			[
+				"CreateOp",
+				"resources\\views\\hospital\\office\\createOffice.blade.php"
+			],
+			[
+				"indexO",
+				"resources\\views\\options\\indexOptions.blade.php"
+			],
+			[
+				"Offi",
+				"app\\Http\\Controllers\\OfficeController.php"
+			],
+			[
+				"OptionCon",
+				"app\\Http\\Controllers\\optionController.php"
+			],
+			[
+				"Specia",
+				"app\\Http\\Controllers\\SpecialityController.php"
+			],
+			[
+				"showSpe",
+				"resources\\views\\hospital\\Speciality\\showSpeciality.blade.php"
+			],
+			[
+				"webCo",
+				"app\\Http\\Controllers\\WebController.php"
+			],
+			[
+				"web.php",
+				"routes\\web.php"
+			],
+			[
+				"optionC",
+				"app\\Http\\Controllers\\optionController.php"
+			],
+			[
+				"editPa",
+				"resources\\views\\hospital\\patient\\editPatient.blade.php"
+			],
+			[
+				"EditDo",
+				"resources\\views\\hospital\\doctor\\editDoctor.blade.php"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 235.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
